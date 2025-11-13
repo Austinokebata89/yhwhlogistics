@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YHWH Logistics - Reliable UK Airport & Parcel Transfers</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="icon" type="image/png" href="asset/favicon.png">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    .fade-up {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.8s ease;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-white shadow-md">
+    <div class="max-w-7xl mx-auto flex justify-between items-center py-4 px-10">
+      <div class="flex items-center space-x-2">
+        <img src="asset/logo1.png" alt="YHWH Logistics Logo" class="h-20 w-auto">
+      </div>
+      <!-- <div>
+        <a href="tel:+447000000000" class="bg-yellow-500 hover:bg-yellow-600 text-white font-semibold py-2 px-4 rounded-full transition duration-300 flex items-center space-x-2">
+          <span>Call Us: +44 700 000 0000</span>
+        </a>
+      </div> -->
+      <nav class="space-x-6 hidden md:block">
+        <a href="#home" class="text-gray-700 hover:text-yellow-500 font-medium">Home</a>
+        <a href="#about" class="text-gray-700 hover:text-yellow-500 font-medium">About Us</a>
+        <a href="#services" class="text-gray-700 hover:text-yellow-500 font-medium">Our Services</a>
+        <a href="#contact" class="text-gray-700 hover:text-yellow-500 font-medium">Contact</a>
+      </nav>
+      <!-- Hamburger -->
+      <button id="menu-btn" class="block md:hidden text-yellow-600 focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="menu" class="hidden md:hidden bg-white border-t border-gray-200">
+      <a href="#home" class="block px-4 py-2 hover:bg-yellow-50">Home</a>
+      <a href="#about" class="block px-4 py-2 hover:bg-yellow-50">About Us</a>
+      <a href="#services" class="block px-4 py-2 hover:bg-yellow-50">Services</a>
+      <a href="#contact" class="block px-4 py-2 hover:bg-yellow-50">Contact</a>
+    </div>
+  </header>
+
+    <a href="tel:+447512345678" class="fixed bottom-6 right-6 bg-yellow-500 hover:bg-yellow-600 text-white p-4 rounded-full shadow-lg transition duration-300 z-50">
+    📞
+    </a>
+
+
+  <!-- Hero Section -->
+  <section id="home" class="relative h-screen flex items-center justify-center bg-cover bg-center" style="background-image: url('https://www.kentprestigecars.co.uk/wp-content/uploads/2019/10/AdobeStock_119619738-1.jpg');">
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+    <div class="relative text-center text-white px-6 fade-up">
+      <h1 class="text-4xl md:text-6xl font-bold mb-4 text-yellow-400">Fast. Reliable. Trusted.</h1>
+      <p class="text-lg md:text-2xl mb-6">Your go-to partner for Airport Transfers, City Travel, and Parcel Delivery across the UK.</p>
+      <a href="#contact"
+        class="bg-yellow-500 hover:bg-yellow-600 text-white font-semibold py-3 px-8 rounded-lg shadow-lg transition">
+        Book Now
+      </a>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="max-w-6xl mx-auto py-24 px-6 fade-up scroll-mt-24">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <img src="asset/image1.jpg" alt="YHWH Logistics Van" class="w-full h-54 object-cover rounded-2xl shadow-lg mx-auto">
+
+      <div class="fade-up">
+        <h3 class="text-3xl font-bold mb-4 text-yellow-600">About Us</h3>
+        <p class="text-gray-700 mb-4">
+          At <strong>YHWH Logistics</strong>, we’re more than just a transport company — we’re your trusted travel and delivery partner across the UK. Whether it’s a smooth airport transfer, a quick city ride, or an urgent parcel delivery, our goal is to make every journey reliable, comfortable, and on time.
+        </p>
+        <p class="text-gray-700 mb-4">
+          With a team of professional drivers and well-maintained vehicles, we ensure that your travel experience is effortless and enjoyable from start to finish. From busy business schedules to everyday errands, we’re here to take the stress out of getting from A to B — safely and efficiently.
+        </p>
+
+        <!-- Hidden paragraphs shown after clicking 'Read More' -->
+        <div id="moreText" class="hidden fade-up">
+          <p class="text-gray-700 mb-4">
+            Our parcel delivery service is designed for individuals and businesses who value speed and security. We handle every item with care, ensuring it reaches its destination promptly and in perfect condition. 
+          </p>
+          <p class="text-gray-700 mb-4">
+            At YHWH Logistics, we believe reliability builds trust — and that’s why we’re available when you need us most. With a customer-first mindset, transparent pricing, and round-the-clock service, we’re proud to be the ride you can always count on.
+          </p>
+        </div>
+
+        <!-- Read More Button -->
+        <button id="readMoreBtn" class="bg-yellow-500 hover:bg-yellow-600 text-white font-semibold py-2 px-6 rounded-full transition duration-300">
+          Read More
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-20 fade-up bg-gray-100 scroll-mt-24">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-bold text-yellow-600 mb-12 text-center">Our Services</h2>
+
+      <div class="grid gap-10 md:grid-cols-3">
+        
+        <!-- Service Card 1 -->
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition duration-300">
+          <img src="https://png.pngtree.com/thumb_back/fw800/background/20230910/pngtree-an-airport-with-a-blue-sign-that-is-on-top-of-image_13198058.png" 
+               alt="Airport Transfer" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-3 text-gray-800">Airport Transfer</h3>
+            <p class="text-gray-600 mb-4">
+              Start or end your trip the right way. Our reliable airport transfer service ensures you arrive on time and in comfort. Sit back, relax, and let YHWH Logistics handle the ride while you focus on your journey.
+            </p>
+          </div>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition duration-300">
+          <img src="https://png.pngtree.com/thumb_back/fh260/background/20230615/pngtree-delivery-and-shipping-concept-3d-render-of-a-cardboard-box-image_3606043.jpg" 
+               alt="Parcel Delivery" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-3 text-gray-800">Parcel Delivery</h3>
+            <p class="text-gray-600 mb-4">
+              Need to send an important document or package quickly? We’ve got you covered. With YHWH Logistics, your parcels are handled with care and delivered on time — every time.
+            </p>
+          </div>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition duration-300">
+          <img src="https://www.shutterstock.com/image-photo/businessman-hands-chauffeur-by-car-600nw-2315443469.jpg" 
+               alt="Corporate Transfer" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-3 text-gray-800">City Travel</h3>
+            <p class="text-gray-600 mb-4">
+              Move around the city with ease and comfort. Whether it’s work, errands, or a fun outing, YHWH Logistics is here to get you where you need to be — quick, safe, and stress-free.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+   <!-- Banner Section -->
+  <section id="home" class="relative h-[60vh] flex items-center justify-center bg-cover bg-center fade-up scroll-mt-24"
+    style="background-image: url('https://static1.squarespace.com/static/57ef6a5929687faa60eaede3/t/61bfcc17a5aab364aaae3beb/1639959575886/iStock-637621388.jpg?format=1500w');">
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+    <div class="relative text-center text-white px-6 fade-up">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4 text-yellow-500">Wherever You’re Headed, We’re Ready</h2>
+      <p class="text-lg mb-6 max-w-4xl text-center">
+        From airport transfers and city travel to urgent parcel deliveries, YHWH Logistics keeps you moving safely and comfortably across the UK — with reliability you can always count on.
+      </p>
+    </div>
+  </section>
+
+  <!-- What Sets Us Apart -->
+  <section class="py-16 bg-gray-100 fade-up scroll-mt-24">
+    <div class="container mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold text-yellow-600 mb-10">What Sets Us Apart</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-lg p-6 shadow fade-in">
+          <h4 class="text-xl font-bold text-yellow-600 mb-2">Trusted</h4>
+          <p>We’ve built a reputation for reliability, professionalism, and consistent quality service.</p>
+        </div>
+        <div class="bg-white rounded-lg p-6 shadow fade-up">
+          <h4 class="text-xl font-bold text-yellow-600 mb-2">Reliable</h4>
+          <p>Our drivers and vehicles are dependable—always ensuring you reach your destination on schedule.</p>
+        </div>
+        <div class="bg-white rounded-lg p-6 shadow fade-up">
+          <h4 class="text-xl font-bold text-yellow-600 mb-2">Premium</h4>
+          <p>Experience top-tier comfort and customer care every time you ride with us.</p>
+        </div>
+        <div class="bg-white rounded-lg p-6 shadow fade-up">
+          <h4 class="text-xl font-bold text-yellow-600 mb-2">Sustainable</h4>
+          <p>We value eco-friendly practices and efficient routes to reduce our carbon footprint.</p>
+        </div>
+        <div class="bg-white rounded-lg p-6 shadow fade-up">
+          <h4 class="text-xl font-bold text-yellow-600 mb-2">Convenient</h4>
+          <p>Easy booking and flexible schedules for your comfort.</p>
+        </div>
+        <div class="bg-white rounded-lg p-6 shadow fade-up">
+          <h4 class="text-xl font-bold text-yellow-600 mb-2">Safe</h4>
+          <p>Your safety is our top priority—with vetted drivers and insured vehicles.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  
+
+   <!-- Contact -->
+  <section id="contact" class="py-20 bg-gray-50 fade-up scroll-mt-24">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-yellow-600 mb-5 text-center">Contact Us</h2>
+      <p class="text-gray-600 text-center mb-12">Have a question or need a ride? Reach out to YHWH Logistics today!</p>
+
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <!-- Left: Image -->
+        <div class="space-y-4">
+          <img 
+            src="asset/contact.jpg" 
+            alt="Contact YHWH Logistics"
+            class="w-full h-50 object-cover rounded-2xl shadow-lg mx-auto"
+          >
+          <div class="bg-white rounded-lg shadow py-3 px-6">
+            <h3 class="text-xl font-semibold text-yellow-600 mb-4">Our Contact Details</h3>
+            <ul class="space-y-3 text-gray-700">
+              <li class="flex items-center gap-3">
+                <img src="https://cdn-icons-png.flaticon.com/512/646/646094.png" class="w-5 h-5" alt="">
+                <span>yhwhlogistics@gmail.com</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <img src="https://cdn-icons-png.flaticon.com/512/597/597177.png" class="w-5 h-5" alt="">
+                <span>+44 7512345678</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <img src="https://cdn-icons-png.flaticon.com/512/2921/2921222.png" class="w-5 h-5" alt="">
+                <span>Mon – Sun</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right: Contact Form -->
+        <div class="bg-white px-8 py-20 rounded-2xl shadow-lg">
+          <h4 class="text-2xl font-semibold text-yellow-600 mb-4">Send Us a Message</h4>
+          <form id="contact-form" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" class="space-y-4 fade-up">
+            <input type="text" name="name" placeholder="Name" required
+              class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-yellow-500">
+            <input type="email" name="email" placeholder="Email" required
+              class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-yellow-500">
+            <textarea name="message" rows="5" placeholder="Your Message" required
+              class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-yellow-500"></textarea>
+            <button type="submit"
+              class="bg-yellow-500 hover:bg-yellow-600 text-white font-semibold py-3 px-8 rounded-lg shadow-lg transition w-full">
+              Send Message
+            </button>
+          </form>
+
+          <!-- Success Message -->
+          <div id="form-success" class="hidden mt-4 text-green-600 font-medium text-center">
+            ✅ Your message was sent successfully! We’ll get back to you shortly.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-12 fade-up scroll-mt-24">
+    <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div>
+        <h4 class="text-yellow-500 font-bold text-lg mb-3">YHWH Logistics</h4>
+        <p>Your trusted partner for airport transfers, city travel and parcel logistics across the UK.</p>
+      </div>
+
+      <div>
+        <h4 class="text-yellow-500 font-bold text-lg mb-3">Quick Links</h4>
+        <ul>
+          <li><a href="#home" class="hover:text-yellow-400">Home</a></li>
+          <li><a href="#about" class="hover:text-yellow-400">About Us</a></li>
+          <li><a href="#services" class="hover:text-yellow-400">Services</a></li>
+          <li><a href="#contact" class="hover:text-yellow-400">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-yellow-500 font-bold text-lg mb-3">Contact Info</h4>
+        <p class="text-sm mt-2">📍 12 Taylor Street, IIkeston DE7 5JP, UK</p>
+        <p class="text-sm mt-2">📞 +44 7512345678</p>
+        <p class="text-sm mt-2">✉️ yhwhlogistics@gmail.com</p>
+        <div class="flex gap-4 mt-4 text-2xl">
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/yhwh_logistics" target="_blank" class="text-[#E4405F] hover:text-[#C13584]" aria-label="Instagram">
+            <i class="bi bi-instagram"></i>
+          </a>
+          <!-- WhatsApp -->
+          <a href="https://wa.me/+4475?text=Hello%20YHWH%20Logistics!" target="_blank" class="text-[#25D366] hover:text-[#1DA851]" aria-label="WhatsApp">
+            <i class="bi bi-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="text-center text-gray-500 mt-10 text-sm">
+      <p>&copy; <span id="year"></span> YHWH Logistics. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+  <script>
+    // Form submission with success message
+    const form = document.getElementById('contact-form');
+    const successMsg = document.getElementById('form-success');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const formData = new FormData(form);
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: formData,
+        headers: { 'Accept': 'application/json' }
+      });
+
+      if (response.ok) {
+        successMsg.classList.remove('hidden');
+        form.reset();
+        setTimeout(() => {
+          successMsg.classList.add('hidden');
+        }, 2000); // Hide after 2 seconds
+      } else {
+        alert('Oops! There was an error submitting the form.');
+      }
+    });
+  </script>
+
+  <script>
+    // Hamburger toggle
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu');
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+
+    // Scroll animation logic
+    const fadeElems = document.querySelectorAll('.fade-up');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.2 });
+    fadeElems.forEach(el => observer.observe(el));
+
+    // Update footer year dynamically
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <script>
+    // Toggle Read More / Read Less logic
+    const readMoreBtn = document.getElementById("readMoreBtn");
+    const moreText = document.getElementById("moreText");
+
+    readMoreBtn.addEventListener("click", () => {
+      moreText.classList.toggle("hidden");
+      if (moreText.classList.contains("hidden")) {
+        readMoreBtn.textContent = "Read More";
+      } else {
+        readMoreBtn.textContent = "Read Less";
+      }
+    });
+  </script>
+
+</body>
+</html>
